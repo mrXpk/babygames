@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Games - Fun for Everyone!</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="background-elements">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <!-- Floating particles -->
+    <div class="particles-container" id="particles"></div>
+
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">BabyGames</h1>
+        </div>
+        <p class="subheading">Fun and educational games for everyone!</p>
+    </header>
+    
+    <main>
+        <!-- Game Cards Section -->
+        <section class="games-section">
+            <h2 class="section-title">Our Amazing Games</h2>
+            <div class="games-grid">
+                <div class="game-card" id="tic-tac-toe">
+                    <div class="card-glow"></div>
+                    <div class="card-badge">NEW</div>
+                    <div class="card-content">
+                        <div class="game-icon">🎯</div>
+                        <h2>Tic Tac Toe</h2>
+                        <p>Classic game with an AI opponent. Challenge our intelligent algorithm!</p>
+                        <div class="game-stats">
+                            <div class="stat">
+                                <span class="stat-value">95%</span>
+                                <span class="stat-label">Win Rate</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">3</span>
+                                <span class="stat-label">Difficulty Levels</span>
+                            </div>
+                        </div>
+                        <button class="play-button" onclick="playGame('tic-tac-toe')">
+                            <span>Play Now</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="game-card" id="rock-paper-scissors">
+                    <div class="card-glow"></div>
+                    <div class="card-badge">HOT</div>
+                    <div class="card-content">
+                        <div class="game-icon">✋</div>
+                        <h2>Rock Paper Scissors</h2>
+                        <p>Challenge the computer in this classic game. Will you outsmart the AI?</p>
+                        <div class="game-stats">
+                            <div class="stat">
+                                <span class="stat-value">10K+</span>
+                                <span class="stat-label">Games Played</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">3</span>
+                                <span class="stat-label">Players</span>
+                            </div>
+                        </div>
+                        <button class="play-button" onclick="playGame('rock-paper-scissors')">
+                            <span>Play Now</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="game-card" id="reaction-game">
+                    <div class="card-glow"></div>
+                    <div class="card-badge">FAST</div>
+                    <div class="card-content">
+                        <div class="game-icon">⚡</div>
+                        <h2>Reaction Game</h2>
+                        <p>Test your reaction time and reflexes. How fast can you respond?</p>
+                        <div class="game-stats">
+                            <div class="stat">
+                                <span class="stat-value">50ms</span>
+                                <span class="stat-label">Best Time</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">∞</span>
+                                <span class="stat-label">Endless Fun</span>
+                            </div>
+                        </div>
+                        <button class="play-button" onclick="playGame('reaction-game')">
+                            <span>Play Now</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Play Section -->
+        <section class="how-to-play">
+            <h2 class="section-title">🎮 How to Play</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">1️⃣</div>
+                    <h3>Choose a Game</h3>
+                    <p>Pick from our collection of fun games</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">2️⃣</div>
+                    <h3>Play & Have Fun</h3>
+                    <p>Enjoy challenging gameplay and exciting features</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">3️⃣</div>
+                    <h3>Beat High Scores</h3>
+                    <p>Compete with friends and climb the leaderboard</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <h2 class="section-title">💬 What Players Say</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial-card">
+                    <div class="testimonial-icon">😊</div>
+                    <p>"These games are so much fun! I play them every day with my kids."</p>
+                    <span class="testimonial-author">- Sarah M.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-icon">🌟</div>
+                    <p>"The perfect mix of education and entertainment. Highly recommended!"</p>
+                    <span class="testimonial-author">- David R.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-icon">❤️</div>
+                    <p>"My children love these games! They're both fun and educational."</p>
+                    <span class="testimonial-author">- Emma K.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 BabyGames. Made with ❤️ by Team Z-Coders</p>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
